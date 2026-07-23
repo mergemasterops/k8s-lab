@@ -1,0 +1,12 @@
+# Terraform working files and state
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Terraform variable files may contain credentials
+*.tfvars
+*.tfvars.json
+
+# SSH and private key files
+*.pem
+*.key
